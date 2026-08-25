@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Genre Finder</title>
+  <meta name="description" content="음악을 검색하고 장르를 한눈에 찾아보는 웹앱" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="app">
+    <header>
+      <div class="logo">GENRE<span>FINDER</span></div>
+      <div class="pill">Spotify 연동 검색</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">MUSIC GENRE EXPLORER</p>
+      <h1>노래를 검색하면<br><span>장르가 보입니다.</span></h1>
+      <p class="sub">곡명이나 아티스트를 입력해 Spotify의 곡 정보를 확인하고, 관련 장르를 탐색해보세요.</p>
+
+      <div class="search">
+        <input id="query" placeholder="예: Blinding Lights, NewJeans..." autocomplete="off" />
+        <button id="searchBtn">검색</button>
+      </div>
+      <p id="status" class="status">Spotify 검색을 사용하려면 아래에서 Client ID를 설정하세요.</p>
+    </section>
+
+    <section id="setup" class="setup card">
+      <div>
+        <strong>Spotify Client ID 설정</strong>
+        <p>Client ID는 공개되어도 되는 식별자이며, 비밀키는 이 웹페이지에 넣지 않습니다.</p>
+      </div>
+      <div class="setup-row">
+        <input id="clientId" placeholder="Spotify Client ID" />
+        <button id="saveClient">저장</button>
+      </div>
+      <small>설정 후 다시 검색하면 Spotify 로그인 화면으로 이동할 수 있습니다.</small>
+    </section>
+
+    <section id="results" class="results"></section>
+
+    <footer>
+      <span>Genre Finder</span>
+      <span>Spotify Web API 기반 · 비상업적 개인 프로젝트용</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
