@@ -29,7 +29,7 @@ async function search(){
   results.innerHTML = '<div class="loading">Spotify에서 검색 중...</div>';
   try{
     const token = await getToken(clientId);
-    const r = await fetch("https://api.spotify.com/v1/search?type=track&limit=12&q="+encodeURIComponent(q),{
+    const r = await fetch("https://api.spotify.com/v1/search?type=track&limit=10&q="+encodeURIComponent(q),{
       headers:{Authorization:"Bearer "+token}
     });
     if(!r.ok) throw new Error("Spotify API 오류");
